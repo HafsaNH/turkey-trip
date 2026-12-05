@@ -95,9 +95,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .day-notes summary { font-weight: 700; }
 .day-notes details p { margin-block: 6px; }
 .optional-stop { margin-block-start: 34px; }
-.optional-stop .stop { max-inline-size: 740px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.optional-stop .stop, .departure-stop { max-inline-size: 740px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .optional-stop .stop + .stop { margin-block-start: 16px; }
 .photo.iask-rates { align-self: center; object-fit: contain; }
+.photo.beylerbeyi-gate { align-self: center; aspect-ratio: 4 / 5; max-block-size: 340px; object-fit: contain; }
 .pending { text-align: center; padding: 65px 20px; border: 1px dashed #b8b5a7; border-radius: 12px; background: var(--white); }
 .pending > span { color: var(--accent); font-size: 26px; }
 .pending h2 { font-size: clamp(24px, 5vw, 35px); }
