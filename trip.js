@@ -24,7 +24,7 @@ function selectDay(tab) {
   if (!pending.hidden) {
     const weekday = tab.querySelector('span').textContent;
     pendingTitle.textContent = `${weekday} ${day} دجنبر`;
-    pendingCopy.textContent = day === '25' ? 'نهار المغادرة. التوقيت على حساب رحلة العودة.' : 'هاد النهار باقي مفتوح لاختياراتكم.';
+    pendingCopy.textContent = 'هاد النهار باقي مفتوح لاختياراتكم.';
   }
 }
 
@@ -55,3 +55,7 @@ document.querySelector('.return-button').addEventListener('click', () => {
   tabs[0].focus();
 });
 document.querySelector('.hero-button').addEventListener('click', showFirstDay);
+
+const requestedDay = new URLSearchParams(window.location.search).get('day');
+const requestedTab = tabs.find(tab => tab.dataset.day === requestedDay);
+if (requestedTab) selectDay(requestedTab);
