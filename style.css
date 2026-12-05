@@ -91,6 +91,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .photo.aqua-florya { object-position: center 48%; }
 .photo.pelit { object-fit: contain; padding-block: 10px; background: #fff; }
 .photo.trend-frame { aspect-ratio: 3 / 5; }
+.trend-list .stop { display: grid; grid-template-columns: clamp(76px, 14vw, 96px) minmax(0, 1fr); }
+.trend-list .trend-frame { block-size: 100%; max-block-size: 144px; aspect-ratio: auto; }
+.trend-list .stop-copy { align-self: center; min-inline-size: 0; }
 .stop-copy { display: flex; flex: 1; flex-direction: column; padding: 12px 15px 14px; }
 .stop-copy time, .stop-time { color: var(--accent); font-size: 13px; font-weight: 700; }
 .stop-copy h2, .stop-copy h3 { font-size: 22px; line-height: 1.35; margin-block: 3px 5px; }
