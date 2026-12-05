@@ -92,7 +92,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .photo.pelit { object-fit: contain; padding-block: 10px; background: #fff; }
 .stop-copy { display: flex; flex: 1; flex-direction: column; padding: 12px 15px 14px; }
 .stop-copy time, .stop-time { color: var(--accent); font-size: 13px; font-weight: 700; }
-.stop-copy h2, .stop-copy h3 { font-size: 22px; line-height: 1.35; margin-block: 3px 5px; }
+.stop-copy h3 { font-size: 22px; line-height: 1.35; margin-block: 3px 5px; }
 .stop-copy > p:not(.stop-time) { color: var(--muted); font-size: 15px; margin-block-end: 10px; }
 .stop a, .day-notes a { color: var(--green); font-weight: 600; font-size: 14px; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .stop-links { display: flex; flex-wrap: wrap; gap: 5px 13px; }
