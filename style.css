@@ -72,6 +72,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .flight > span { margin-inline-end: 6px; color: var(--green); }
 .stops { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .stop { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: var(--white); border: 1px solid var(--line); border-radius: 11px; }
+.stop-photo { min-inline-size: 0; margin: 0; background: var(--sage); }
+.stop-photo figcaption { padding: 8px 13px 10px; border-block-end: 1px solid var(--line); color: var(--ink); font-size: 14px; line-height: 1.55; }
+.stop-photo figcaption a { display: inline-block; margin-inline-start: 4px; }
+.photo-reference { margin-block-start: 5px; }
+.photo-reference summary { color: var(--green); font-weight: 600; }
+.photo-reference img { display: block; width: 100%; height: auto; margin-block: 7px 3px; border-radius: 5px; }
 .photo { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #e4e2d7; }
 .photo.street { object-position: 55% 34%; }
 .photo.square { object-position: 50% 68%; }
