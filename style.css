@@ -130,6 +130,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .restaurant-group { scroll-margin-block-start: 20px; }
 .restaurant-group .stop + .stop { margin-block-start: 16px; }
 .photo.prados-pasta { object-view-box: inset(3% 30% 5% 33%); object-position: center 65%; }
+.photo.bomba-potato { object-view-box: inset(3% 26% 2% 34%); object-position: center 25%; }
 .restaurant-meals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-block-start: 24px; }
 
 @media (max-width: 850px) {
